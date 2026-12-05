@@ -44,8 +44,8 @@ for (const w of workflows) {
 
 const CAL   = 'https://calendar.app.google/XgzHeDeyYp9DyvYJ6';
 const EMAIL = 'bryan@perseidechocreations.com';
-const PHONE = '425-243-3473';
-const PHONE_HREF = 'tel:+14252433473';
+const PHONE = '719-287-8523';
+const PHONE_HREF = 'tel:+17192878523';
 
 /* ---------- identity ----------
    One business, one person, the same links on every page. Search engines
@@ -409,7 +409,7 @@ function jsonLd (c, d) {
     sameAs: SAME_AS,
     founder: PERSON,
     email: EMAIL,
-    telephone: '+1-425-243-3473',
+    telephone: '+1-719-287-8523',
     image: `${ORIGIN}/art/ind-street.webp`,
     priceRange: '$750 - $9,000',
     address: {
@@ -639,7 +639,7 @@ function hub (d) {
       '@id': `${ORIGIN}/#business`,
       name: 'Perseid Echo',
       alternateName: ALT_NAME,
-      telephone: '+1-425-243-3473',
+      telephone: '+1-719-287-8523',
       email: EMAIL,
       sameAs: SAME_AS
     },
