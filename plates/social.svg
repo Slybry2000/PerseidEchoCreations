@@ -1,0 +1,105 @@
+<svg viewBox="0 0 600 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#191819">
+<title>Three red hearts ringing from a megaphone</title>
+<defs>
+ <pattern id="soc-fine" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(15)">
+  <circle cx="2.5" cy="2.5" r="1.48" fill="#191819"/>
+ </pattern>
+ <pattern id="soc-mid" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(15)">
+  <circle cx="3.5" cy="3.5" r="2.78" fill="#191819"/>
+ </pattern>
+ <pattern id="soc-light" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(15)">
+  <circle cx="3" cy="3" r="1.3" fill="#fff4da"/>
+ </pattern>
+ <path id="soc-love" d="M0 75C-27 55-82 11-82-30-82-79-25-92 0-48 25-92 82-79 82-30 82 11 27 55 0 75Z"/>
+ <g id="soc-heart">
+  <use xlink:href="#soc-love" x="1" y="7" fill="#191819"/>
+  <use xlink:href="#soc-love" fill="#e53525"/>
+  <path d="M0 75C29 41 79-9 74-56 96-25 71 16 0 75Z" fill="url(#soc-fine)"/>
+  <path d="M-71-28C-70-57-48-70-31-62-50-63-65-49-71-28Z" fill="#fff4da"/>
+ </g>
+ <path id="soc-flash" d="M0-49 6-11 31-30 11-6 49 0 11 6 31 30 6 11 0 49-6 11-31 30-11 6-49 0-11-6-31-30-6-11Z"/>
+ <path id="soc-slot" d="M0 0Q-7 26 0 52" fill="none" stroke="#191819" stroke-width="6" stroke-linecap="round"/>
+ <style>
+ @media (prefers-reduced-motion:no-preference){
+ .soc-cone{transform-origin:190px 373px;animation:soc-blast 3.7s ease-out both}
+ .soc-song{animation:soc-throb 3.7s cubic-bezier(.23,.67,.29,1) both}
+ .soc-ping{animation:soc-lilt 3.7s cubic-bezier(.23,.67,.29,1) both}
+ .soc-trill{animation:soc-echo 3.7s ease-out both}
+ .soc-spark{animation:soc-spray 3.7s ease-out both}
+ }
+ @keyframes soc-blast{0%{transform:rotate(1deg)}11%,43%{transform:rotate(3deg)}17%,48%{transform:translate(-6px,5px) rotate(-3deg)}29%,58%{transform:rotate(1deg)}35%,72%,100%{transform:none}}
+ @keyframes soc-throb{0%{transform:scale(.89)}11%,43%{transform:translate(-23px,18px) rotate(-6deg) scale(.68)}21%,51%{transform:translate(3px,-4px) rotate(3deg) scale(1.075)}31%,62%{transform:scale(.94)}36%,79%,100%{transform:none}}
+ @keyframes soc-lilt{0%{transform:scale(.84)}13%,48%{transform:translate(-23px,15px) scale(.56)}26%,58%{transform:translate(2px,-4px) rotate(9deg) scale(1.13)}36%,72%,100%{transform:none}}
+ @keyframes soc-echo{0%{opacity:.95}11%,40%{transform:translate(-9px,7px);opacity:.32}24%,53%{transform:translate(7px,-6px);opacity:1}35%,70%,100%{transform:none;opacity:1}}
+ @keyframes soc-spray{0%,11%,45%{transform:rotate(-18deg) scale(.54)}24%,55%{transform:rotate(32deg) scale(1.09)}39%,73%,100%{transform:none}}
+ </style>
+</defs>
+<g class="soc-cone">
+ <g transform="rotate(-26 300 250)">
+  <g transform="translate(0 51) scale(1 .82)">
+  <path d="M74 271H153Q146 317 119 402L132 410 122 443 66 436Q53 434 56 418L81 311Q84 295 74 271Z"/>
+  <path d="M131 299 155 301 144 337 121 336Z"/>
+  <path d="M131 300 151 302 140 332 121 331Z" fill="#e53525"/>
+  <path d="M89 295Q91 311 63 420L66 425 100 300Z" fill="#fff4da"/>
+  <path d="M99 296 83 426 70 423Z" fill="url(#soc-light)"/>
+  <path d="M68 423 125 430M113 310 107 329M103 350 98 369M93 390 88 409" stroke="#fff4da" stroke-width="2.6"/>
+  <path d="M107 293Q112 327 75 412L111 422 122 294Z" fill="url(#soc-light)"/>
+  </g>
+  <rect x="15" y="197" width="75" height="69" rx="19"/>
+  <path d="M54 207C23 209 22 218 22 238 28 222 30 218 54 218Z" fill="#fff4da"/>
+  <path d="M66 172H148V293H66C36 293 36 172 66 172Z"/>
+  <path d="M66 180H135V266H64C49 257 51 182 66 180Z" fill="#fff4da"/>
+  <path d="M47 260 145 224V274H63Z" fill="url(#soc-mid)"/>
+  <path d="M70 172Q45 215 65 282M137 179Q120 225 137 286" fill="none" stroke="#fff4da" stroke-width="2"/>
+  <use xlink:href="#soc-slot" x="70" y="192"/><use xlink:href="#soc-slot" x="83" y="192"/><use xlink:href="#soc-slot" x="96" y="192"/><use xlink:href="#soc-slot" x="109" y="192"/>
+  <path d="M129 171Q100 222 129 294H164V171Z"/>
+  <path d="M130 178Q112 227 130 279M137 179Q119 226 137 279" fill="none" stroke="#fff4da" stroke-width="2"/>
+  <path d="M140 179C210 173 275 69 328 54L338 408C277 397 207 288 140 285Q118 231 140 179Z"/>
+  <path d="M145 187C211 183 271 90 325 65L329 244 146 253Q133 219 145 187Z" fill="#fff4da"/>
+  <path d="M141 214C206 207 266 149 306 116L322 249 145 270Z" fill="url(#soc-mid)"/>
+  <path d="M142 243C192 246 257 228 302 207V269L139 265Z"/>
+  <path d="M148 256C206 260 244 268 288 284V338C252 319 190 268 149 268Z" fill="url(#soc-light)"/>
+  <path d="M153 200C205 195 269 111 298 93" stroke="#191819" stroke-width="1.9" fill="none"/>
+  <path d="M152 277C212 283 274 368 309 383" fill="none" stroke="#fff4da" stroke-width="2.3"/>
+  <ellipse cx="332" cy="231" rx="84" ry="178"/>
+  <ellipse cx="332" cy="231" rx="77" ry="170" fill="#fff4da"/>
+  <ellipse cx="334" cy="231" rx="69" ry="161"/>
+  <ellipse cx="336" cy="231" rx="63" ry="155" fill="#e53525"/>
+  <path d="M336 76C261 80 240 359 336 386 270 317 275 134 336 76Z"/>
+  <path d="M336 76C260 91 255 361 336 386 303 330 298 114 368 95Q354 78 336 76Z" fill="url(#soc-mid)"/>
+  <path d="M286 188C302 125 351 106 385 122 359 64 311 43 286 188Z" fill="url(#soc-fine)"/>
+  <path d="M378 338Q350 388 319 359Q346 391 378 338Z" fill="#fff4da"/>
+  <path d="M275 189 347 199V264L275 274Q269 232 275 189Z"/>
+  <path d="M277 199 339 204V224L274 223Z" fill="#fff4da"/>
+  <path d="M274 221 339 215V247L274 250Z" fill="url(#soc-mid)"/>
+  <path d="M312 198Q302 228 312 262M318 198Q308 228 318 262" stroke="#fff4da" stroke-width="2" fill="none"/>
+  <ellipse cx="347" cy="231" rx="16" ry="33"/>
+  <ellipse cx="347" cy="231" rx="11.5" ry="28" stroke="#fff4da" stroke-width="3"/>
+ </g>
+</g>
+<g fill="#fff4da">
+ <path d="M334 220 371 146 381 157ZM356 238 438 211 440 222Z"/>
+</g>
+<g class="soc-trill">
+ <path d="M356 204 395 148 404 162ZM393 211 437 194 440 201ZM347 174 352 107 366 114Z"/>
+ <path d="M551 162Q572 132 567 96M565 165Q589 127 577 83M392 60Q409 27 448 26M380 54Q399 18 432 15M434 253 489 253" stroke="#191819" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="translate(466 123)">
+ <g class="soc-song"><use xlink:href="#soc-heart" transform="rotate(17)"/></g>
+</g>
+<g transform="translate(533 246)">
+ <g class="soc-ping"><use xlink:href="#soc-heart" transform="rotate(30) scale(.43)"/></g>
+</g>
+<g transform="translate(343 53)">
+ <g class="soc-ping"><use xlink:href="#soc-heart" transform="rotate(-12) scale(.38)"/></g>
+</g>
+<g transform="translate(104 131)" fill="#e53525">
+ <g class="soc-spark"><use xlink:href="#soc-flash"/></g>
+</g>
+<g transform="translate(157 88) scale(.39)">
+ <g class="soc-spark"><use xlink:href="#soc-flash"/></g>
+</g>
+<g transform="translate(476 368) scale(.55)">
+ <g class="soc-spark"><use xlink:href="#soc-flash"/></g>
+</g>
+</svg>

@@ -1,0 +1,66 @@
+<svg id="pec-still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520">
+<title>Pointer, prism and shifting lines</title>
+<defs>
+ <clipPath id="de-mask"><circle r="214"/></clipPath>
+ <pattern id="de-dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="3" cy="3" r="1.75" fill="#18161c"/></pattern>
+ <path id="de-ptr" d="M0 0V321L82 247 158 405 229 371 154 215H271Z"/>
+ <g id="de-flow" fill="#fff3d8"><path d="M-265 -227.7q118 -133 265 0T265 -227.7v4.16q-118 133-265 0T-265 -223.54Z"/>
+<path d="M-265 -211.09q118 -133 265 0T265 -211.09v4.48q-118 133-265 0T-265 -206.61Z"/>
+<path d="M-265 -194.48q118 -133 265 0T265 -194.48v4.8q-118 133-265 0T-265 -189.68Z"/>
+<path d="M-265 -177.87q118 -133 265 0T265 -177.87v5.13q-118 133-265 0T-265 -172.75Z"/>
+<path d="M-265 -161.27q118 -133 265 0T265 -161.27v5.45q-118 133-265 0T-265 -155.82Z"/>
+<path d="M-265 -144.66q118 -133 265 0T265 -144.66v5.77q-118 133-265 0T-265 -138.89Z"/>
+<path d="M-265 -128.05q118 -133 265 0T265 -128.05v6.09q-118 133-265 0T-265 -121.96Z"/>
+<path d="M-265 -111.45q118 -133 265 0T265 -111.45v6.41q-118 133-265 0T-265 -105.04Z"/>
+<path d="M-265 -94.84q118 -133 265 0T265 -94.84v6.73q-118 133-265 0T-265 -88.11Z"/>
+<path d="M-265 -78.23q118 -133 265 0T265 -78.23v7.05q-118 133-265 0T-265 -71.18Z"/>
+<path d="M-265 -61.62q118 -133 265 0T265 -61.62v7.38q-118 133-265 0T-265 -54.25Z"/>
+<path d="M-265 -45.02q118 -133 265 0T265 -45.02v7.7q-118 133-265 0T-265 -37.32Z"/>
+<path d="M-265 -28.41q118 -133 265 0T265 -28.41v8.02q-118 133-265 0T-265 -20.39Z"/>
+<path d="M-265 -11.8q118 -133 265 0T265 -11.8v8.34q-118 133-265 0T-265 -3.46Z"/>
+<path d="M-265 4.8q118 -133 265 0T265 4.8v8.66q-118 133-265 0T-265 13.46Z"/>
+<path d="M-265 21.41q118 -133 265 0T265 21.41v8.98q-118 133-265 0T-265 30.39Z"/>
+<path d="M-265 38.02q118 -133 265 0T265 38.02v9.3q-118 133-265 0T-265 47.32Z"/>
+<path d="M-265 54.63q118 -133 265 0T265 54.63v9.63q-118 133-265 0T-265 64.25Z"/>
+<path d="M-265 71.23q118 -133 265 0T265 71.23v9.95q-118 133-265 0T-265 81.18Z"/>
+<path d="M-265 87.84q118 -133 265 0T265 87.84v10.27q-118 133-265 0T-265 98.11Z"/>
+<path d="M-265 104.45q118 -133 265 0T265 104.45v10.59q-118 133-265 0T-265 115.04Z"/>
+<path d="M-265 121.05q118 -133 265 0T265 121.05v10.91q-118 133-265 0T-265 131.96Z"/>
+<path d="M-265 137.66q118 -133 265 0T265 137.66v11.23q-118 133-265 0T-265 148.89Z"/>
+<path d="M-265 154.27q118 -133 265 0T265 154.27v11.55q-118 133-265 0T-265 165.82Z"/>
+<path d="M-265 170.88q118 -133 265 0T265 170.88v11.88q-118 133-265 0T-265 182.75Z"/>
+<path d="M-265 187.48q118 -133 265 0T265 187.48v12.2q-118 133-265 0T-265 199.68Z"/>
+<path d="M-265 204.09q118 -133 265 0T265 204.09v12.52q-118 133-265 0T-265 216.61Z"/>
+<path d="M-265 220.7q118 -133 265 0T265 220.7v12.84q-118 133-265 0T-265 233.54Z"/></g>
+</defs>
+<style>
+#pec-still:target{--pec-time:0s}
+
+@media (prefers-reduced-motion:no-preference) {
+.de-bob{animation:de-bob var(--pec-time,3.5s) cubic-bezier(.27,.75,.35,1) both}
+.de-band{animation:de-echo var(--pec-time,3.5s) cubic-bezier(.27,.65,.26,1) both}
+.de-wave{animation:de-sweep var(--pec-time,3.5s) cubic-bezier(.17,.71,.34,1) both}
+.de-burst{animation:de-burst var(--pec-time,3.5s) cubic-bezier(.23,.67,.27,1) both}
+.de-dot{animation:de-dot var(--pec-time,3.5s) cubic-bezier(.23,.67,.27,1) both}
+}
+@keyframes de-bob{0%{transform:translate(6px,5px)} 18%{transform:translate(12px,9px)}30%{transform:translate(-8px,-8px)}38%{transform:translate(0,0)}63%{transform:translate(11px,9px)}77%{transform:translate(-6px,-5px)}100%{transform:translate(0,0)}}
+@keyframes de-echo{0%,100%{transform:scaleX(1)}31%{transform:scaleX(.58)}50%{transform:scaleX(1.18)}74%{transform:scaleX(.65)}}
+@keyframes de-sweep{0%,24%{transform:rotate(-28deg)}66%{transform:rotate(148deg)}100%{transform:rotate(332deg)}}
+@keyframes de-burst{0%,100%{transform:scale(1)}24%{transform:scale(.68)}34%{transform:scale(1.1)}50%,70%{transform:scale(.72)}82%{transform:scale(1.1)}}
+@keyframes de-dot{0%{transform:translate(377px,339px)} 27%{transform:translate(0,0)}32%{transform:scale(.73)}46%{transform:scale(1)}70%{transform:scale(1)}77%{transform:scale(.76)}89%{transform:scale(1.1)}100%{transform:scale(1)}}
+*{animation:none!important;transition:none!important}</style>
+<g transform="translate(372 238)"><circle r="214" fill="#18161c"/><g clip-path="url(#de-mask)"><g class="de-wave" transform="rotate(-28)"><use href="#de-flow"/></g></g><circle r="215" stroke="#18161c" fill="none" stroke-width="5"/></g>
+<g transform="translate(126 90)">
+<g class="de-burst" fill="#18161c"><path d="M-35-23-95-60-88-70-32-29ZM-10-39-34-72-19-79 0-41ZM24-36 42-74 52-68 30-33ZM-44 2-109-5-110 10-44 9ZM-39 35-92 62-98 48-43 28ZM-12 46-46 89-56 79-22 42Z"/></g>
+<circle r="27" fill="#fa4926" stroke="#18161c" stroke-width="4"/>
+<g transform="rotate(-4)" stroke-linejoin="miter" class="de-layer"><g class="de-bob">
+ <g transform="matrix(132 -32 82 -74 0 321)"><g class="de-band"><rect width="1.002" height="1.003" fill="#18161c"/><rect x="0.005" y=".009" width="0.33" height=".982" fill="#fa4926"/><rect x="0.36" y=".009" width="0.17" height=".982" fill="#fff3d8"/><rect x="0.71" y=".009" width="0.25" height=".982" fill="#2046c8"/><rect width="1" height="1" fill="#18161c" opacity=".36"/></g></g>
+<g transform="matrix(132 -32 71 -34 158 405)"><g class="de-band"><rect width="1.002" height="1.003" fill="#18161c"/><rect x="0.005" y=".009" width="0.33" height=".982" fill="#fa4926"/><rect x="0.36" y=".009" width="0.17" height=".982" fill="#fff3d8"/><rect x="0.71" y=".009" width="0.25" height=".982" fill="#2046c8"/><rect width="1" height="1" fill="#18161c" opacity=".36"/></g></g>
+<g transform="matrix(132 -32 75 156 154 215)"><g class="de-band"><rect width="1.002" height="1.003" fill="#18161c"/><rect x="0.005" y=".009" width="0.33" height=".982" fill="#fa4926"/><rect x="0.36" y=".009" width="0.17" height=".982" fill="#fff3d8"/><rect x="0.71" y=".009" width="0.25" height=".982" fill="#2046c8"/></g></g>
+<g transform="matrix(132 -32 271 215 0 0)"><g class="de-band"><rect width="1.002" height="1.003" fill="#18161c"/><rect x="0.005" y=".009" width="0.33" height=".982" fill="#fa4926"/><rect x="0.36" y=".009" width="0.17" height=".982" fill="#fff3d8"/><rect x="0.71" y=".009" width="0.25" height=".982" fill="#2046c8"/></g></g>
+ <use href="#de-ptr" transform="translate(21 -5)" fill="url(#de-dots)"/>
+ <use href="#de-ptr" fill="#fff3d8" stroke="#18161c" stroke-width="14"/>
+</g></g>
+<g class="de-dot"><circle r="27" fill="#fa4926" stroke="#18161c" stroke-width="4"/><path d="M-16-5Q-11-18 0-17" stroke="#fff3d8" fill="none" stroke-width="4"/></g>
+</g>
+</svg>

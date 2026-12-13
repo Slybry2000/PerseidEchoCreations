@@ -1,0 +1,213 @@
+<svg id="pec-still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520">
+<title>Threading a motion picture projector</title>
+<defs>
+ <pattern id="vi-dots" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(35)"><circle cx="2.5" cy="2.5" r="1.45" fill="#191918"/></pattern>
+ <pattern id="vi-shade" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(26)"><circle cx="3" cy="3" r="1.4" fill="#ff622a"/></pattern>
+ <clipPath id="vi-hole"><path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(0)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(72)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(144)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(216)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(288)"/></clipPath>
+ <g id="vi-rim"><circle r="96" stroke="#fff2d5" fill="#191918" stroke-width="4"/><circle r="90" stroke="#ff622a" stroke-width="3" fill="none"/></g>
+ <path id="vi-trace" d="M25 131 Q25 208 70 255T184 298 Q211 290 116 210 Q55 131 165 118 H380 Q431 197 302 243"/>
+ <g id="vi-wheel"><circle r="23" fill="#191918" stroke="#fff2d5" stroke-width="3"/><circle r="18" stroke="#ff622a" stroke-width="2" fill="none"/><g class="vi-wheel"><circle r="4" cx="0" cy="-12" stroke="none" fill="#fff2d5" transform="rotate(0)"/>
+<circle r="4" cx="0" cy="-12" stroke="none" fill="#fff2d5" transform="rotate(60)"/>
+<circle r="4" cx="0" cy="-12" stroke="none" fill="#fff2d5" transform="rotate(120)"/>
+<circle r="4" cx="0" cy="-12" stroke="none" fill="#fff2d5" transform="rotate(180)"/>
+<circle r="4" cx="0" cy="-12" stroke="none" fill="#fff2d5" transform="rotate(240)"/>
+<circle r="4" cx="0" cy="-12" stroke="none" fill="#fff2d5" transform="rotate(300)"/><g transform="translate(0 0) scale(0.78)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g></g></g>
+</defs>
+<style>
+#pec-still:target{--pec-time:0s}
+@media (prefers-reduced-motion:no-preference) {
+.vi-spin {animation:vi-spin var(--pec-time,3.65s) cubic-bezier(.29,.55,.56,1) both}
+.vi-wheel {animation:vi-motor var(--pec-time,3.65s) cubic-bezier(.29,.55,.56,1) both}
+.vi-film {animation:vi-feed var(--pec-time,3.65s) cubic-bezier(.29,.55,.56,1) both}
+.vi-flare {animation:vi-flash var(--pec-time,3.65s) cubic-bezier(.3,.6,.35,1) both}
+.vi-house {animation:vi-flutter var(--pec-time,3.65s) ease-out both}
+.vi-spark {animation:vi-jump var(--pec-time,3.65s) cubic-bezier(.22,.62,.21,1) both}
+}
+@keyframes vi-spin {0%{transform:rotate(-720deg)}100%{transform:rotate(0)}}
+@keyframes vi-motor {0%{transform:rotate(1440deg)}100%{transform:rotate(0)}}
+@keyframes vi-feed {from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@keyframes vi-flash {0%,26%,66%,100%{transform:scale(1)} 10%,32%,70% {transform:scale(.77)}15%,39%,79%{transform:scale(1.28)}}
+@keyframes vi-flutter {0%,9%,14%,27%,34%,38%,72%,80%,100%{opacity:1}10%,33%,36%,76%{opacity:.58}}
+@keyframes vi-jump {0% {transform:translate(-339px,-184px) scale(.76)} 17%{transform:translate(-249px,-8px) scale(.66)}24%{transform:translate(-99px,-8px)}35%,42%{transform:translate(0,0) scale(1.1)}54%,70%{transform:scale(.8)}80%{transform:scale(1.2)}100%{transform:scale(1)}}
+</style>
+<!-- Shadow and metal feet -->
+<path d="M18 472 164 422 531 453 341 505Z" fill="url(#vi-shade)"/>
+<path d="M91 386v46l-18 7v14l51 4 24-11v-14l-15-5v-41Zm173 13v48l-18 8v14l52 5 24-11v-14l-15-5v-45Z" stroke="#fff2d5" stroke-width="4" fill="#191918"/>
+<path d="M73 440l51 4v13l-51-4Zm173 16 52 4v14l-52-5Z" fill="#fff2d5"/>
+<path d="M90 412v21l18 2v-21Zm173 13v23l18 2v-22Z" fill="#ff622a"/>
+<!-- Cast housing -->
+<path d="M56 239 109 204Q114 201 125 202L353 225Q371 227 371 246V368Q371 386 357 395L305 430Z" fill="#ff622a" stroke="#fff2d5" stroke-width="3.5"/>
+<path d="M295 271 368 231Q373 234 373 247V370Q373 389 360 397L305 432Z" fill="#191918" stroke="#fff2d5" stroke-width="4"/>
+<path d="M295 272 368 231V371Q368 386 360 394L305 429Z" fill="url(#vi-shade)"/>
+<g transform="translate(51 237) skewY(5.8)">
+ <rect width="264" height="174" rx="23" fill="#191918" stroke="#191918" stroke-width="5"/>
+ <rect width="258" height="174" rx="23" fill="#fff2d5"/>
+ <rect x="7" y="8" width="244" height="157" rx="16" fill="none" stroke="#191918" stroke-width="2"/>
+ <path d="M7 61H250V151Q250 165 236 165H22Q7 165 7 151Z" fill="url(#vi-dots)"/>
+ <path d="M8 62H249V151Q249 165 235 165H23Q8 165 8 151Z" fill="#ff622a"/>
+ <path d="M7 61H250V151Q250 165 236 165H22Q7 165 7 151Z" fill="none" stroke="#191918" stroke-width="2.5"/>
+ <path d="M108 62H250V151Q250 165 236 165H107Z" fill="url(#vi-dots)"/>
+ <rect x="23" y="79" width="88" height="67" rx="7" fill="#fff2d5" stroke="#191918" stroke-width="3"/>
+ <rect x="30" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="38.5" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="47" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="55.5" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="64" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="72.5" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="81" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="89.5" y="84" width="6" height="57" rx="3" fill="#191918"/>
+<rect x="98" y="84" width="6" height="57" rx="3" fill="#191918"/>
+ <g transform="translate(178 114)">
+ <circle r="52" fill="#191918"/>
+ <circle r="48" fill="none" stroke="#fff2d5" stroke-width="2"/>
+ <g stroke="#fff2d5" stroke-width="3" transform="scale(.92)"><path d="M0-43V-50" transform="rotate(-48)"/>
+<path d="M0-43V-50" transform="rotate(-32)"/>
+<path d="M0-43V-50" transform="rotate(-16)"/>
+<path d="M0-43V-50" transform="rotate(0)"/>
+<path d="M0-43V-50" transform="rotate(16)"/>
+<path d="M0-43V-50" transform="rotate(32)"/>
+<path d="M0-43V-50" transform="rotate(48)"/></g>
+ <circle cx="0" cy="4" r="32" fill="#ff622a" stroke="#fff2d5" stroke-width="3"/>
+ <circle cx="-5" cy="7" r="32" fill="#fff2d5" stroke="#191918" stroke-width="3"/>
+ <circle cx="-5" cy="7" r="25" fill="none" stroke="#191918" stroke-width="2"/>
+ <path d="M-9 9 3-22 10-19-5 11Z" fill="#191918"/>
+ <g transform="translate(-5 7) scale(0.75)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g>
+ </g>
+ <g transform="translate(18 19) scale(0.52)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g><g transform="translate(238 19) scale(0.52)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g><g transform="translate(18 153) scale(0.52)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g><g transform="translate(239 154) scale(0.52)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g>
+ <rect x="38" y="20" width="178" height="27" rx="13" fill="#191918"/>
+ <path d="M50 33H204" stroke="#ff622a" stroke-width="9" stroke-dasharray="4 7"/>
+</g>
+<!-- Reel supports -->
+<path d="M123 122 194 239 205 240 323 140" fill="none" stroke="#191918" stroke-width="36"/>
+<path d="M123 122 194 239 205 240 323 140" fill="none" stroke="#fff2d5" stroke-width="24"/>
+<path d="M123 122 194 239 205 240 323 140" fill="none" stroke="#191918" stroke-width="10"/>
+<g fill="none"><use href="#vi-trace" stroke="#191918" stroke-width="19"/><use href="#vi-trace" stroke="#ff622a" stroke-width="12"/><use class="vi-film" href="#vi-trace" stroke="#191918" stroke-width="6" stroke-dasharray="4 5"/></g>
+<use href="#vi-wheel" x="89" y="256"/>
+<use href="#vi-wheel" x="190" y="289"/>
+<use href="#vi-wheel" x="295" y="249"/>
+
+<g transform="translate(116 125) scale(.93 1)">
+ <use href="#vi-rim" x="17" y="-10"/>
+ 
+ <circle r="96" stroke="#191918" stroke-width="9"/>
+ <circle r="96" fill="#fff2d5"/>
+ <g class="vi-spin">
+ <g transform="rotate(35)">
+ <circle r="90" fill="none" stroke="#191918" stroke-width="2"/>
+ <circle r="85" fill="none" stroke="#191918" stroke-width="1.5"/>
+ <g fill="#191918" stroke="#191918" stroke-width="3"><path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(0)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(72)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(144)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(216)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(288)"/></g>
+ <g clip-path="url(#vi-hole)"><g opacity=".48"><circle r="27" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="29.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="32.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="34.8" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="37.4" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="40" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="42.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="45.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="47.8" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="50.400000000000006" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="53" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="55.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="58.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="60.800000000000004" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="63.4" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="66" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="68.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="71.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="73.80000000000001" stroke-width=".7" stroke="#ff622a" fill="none"/>
+<circle r="76.4" stroke-width=".7" stroke="#ff622a" fill="none"/>
+<circle r="79" stroke-width="1.2" stroke="#ff622a" fill="none"/>
+<circle r="81.6" stroke-width=".7" stroke="#ff622a" fill="none"/>
+<circle r="84.2" stroke-width=".7" stroke="#ff622a" fill="none"/></g><circle r="28" fill="#ff622a"/></g>
+ <g transform="rotate(36)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(108)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(180)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(252)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(324)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+
+ <circle r="17" fill="#191918"/><circle r="12" fill="#ff622a"/>
+ <g transform="translate(0 0) scale(0.92)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g>
+ </g>
+ </g>
+</g>
+
+<g transform="translate(318 141) scale(.93 1)">
+ <use href="#vi-rim" x="17" y="-10"/>
+ 
+ <circle r="96" stroke="#191918" stroke-width="9"/>
+ <circle r="96" fill="#fff2d5"/>
+ <g class="vi-spin">
+ <g transform="rotate(70)">
+ <circle r="90" fill="none" stroke="#191918" stroke-width="2"/>
+ <circle r="85" fill="none" stroke="#191918" stroke-width="1.5"/>
+ <g fill="#191918" stroke="#191918" stroke-width="3"><path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(0)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(72)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(144)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(216)"/>
+<path d="M-5-26C-14-33-29-51-29-59Q-29-74 0-74T29-59C29-51 14-33 5-26Q0-23-5-26Z" transform="rotate(288)"/></g>
+ <g clip-path="url(#vi-hole)"><g opacity=".48"><circle r="27" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="29.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="32.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="34.8" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="37.4" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="40" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="42.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="45.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="47.8" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="50.400000000000006" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="53" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="55.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="58.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="60.800000000000004" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="63.4" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="66" stroke-width="1.2" stroke="#fff2d5" fill="none"/>
+<circle r="68.6" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="71.2" stroke-width=".7" stroke="#fff2d5" fill="none"/>
+<circle r="73.80000000000001" stroke-width=".7" stroke="#ff622a" fill="none"/>
+<circle r="76.4" stroke-width=".7" stroke="#ff622a" fill="none"/>
+<circle r="79" stroke-width="1.2" stroke="#ff622a" fill="none"/>
+<circle r="81.6" stroke-width=".7" stroke="#ff622a" fill="none"/>
+<circle r="84.2" stroke-width=".7" stroke="#ff622a" fill="none"/></g><circle r="28" fill="#ff622a"/></g>
+ <g transform="rotate(36)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(108)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(180)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(252)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+<g transform="rotate(324)"><circle cy="-72" r="5.5" fill="#191918"/><circle cy="-72" r="2.5" fill="#ff622a"/></g>
+
+ <circle r="17" fill="#191918"/><circle r="12" fill="#ff622a"/>
+ <g transform="translate(0 0) scale(0.92)"><circle r="8" fill="#191918"/><circle cx="-1" cy="-1" r="5" fill="#fff2d5"/><path stroke="#191918" stroke-width="2" d="m-4 2 6-6"/></g>
+ </g>
+ </g>
+</g>
+<!-- Focus barrel -->
+<path d="M332 277H352V374H332Q303 325 332 277Z" stroke="#fff2d5" stroke-width="3" fill="#ff622a"/>
+<path d="M334 287H409V358H334Q315 327 334 287Z" fill="#191918"/>
+<path d="M343 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M350 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M357 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M364 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M371 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M378 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M385 286c-22 0-25 73-2 73h9c-22 0-21-73 2-73Z" fill="#191918" stroke="#fff2d5" stroke-width="2.6"/>
+<path d="M397 279H423V366H397C369 366 369 279 397 279Z" stroke="#fff2d5" stroke-width="3" fill="#ff622a"/>
+<ellipse cx="423" cy="322.5" rx="23" ry="43.5" stroke="#fff2d5" stroke-width="4" fill="#191918"/>
+<ellipse cx="423" cy="322.5" rx="16" ry="34" fill="#ff622a"/>
+<!-- Shutter and cone of projected light -->
+<g class="vi-house">
+ <path d="M422 306 583 49V446L422 343Z" fill="#ff622a"/>
+ <path d="M422 310 583 121V406L422 336Z" fill="#ffda73"/>
+ <path d="M422 313 583 194V377L422 331Z" fill="#fff2d5"/>
+ <path d="M432 274 567 31 560 50ZM431 357 573 460 571 455Z" fill="#fff2d5"/>
+ <path d="M441 316 583 221V227ZM441 318 583 256V266ZM451 323 583 297V307ZM450 329 583 339V350Z" fill="#ffda73"/>
+</g>
+<g transform="translate(438 322)"><g class="vi-flare"><path d="M-5-8 -3-66 5-8 50-46 12-1 79 7 12 10 43 44 4 14 -2 66 -8 12 -36 36 -15 6 -54-4 -14-5 -39-42Z" fill="#fff2d5"/></g>
+<g class="vi-spark"><circle r="14" fill="#ff622a"/><circle r="7" fill="#fff2d5"/></g></g>
+</svg>

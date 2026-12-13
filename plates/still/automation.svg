@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" fill="#171612">
+<title>Automation. A blue marble sets the machinery in motion.</title>
+<defs>
+ <pattern id="dots" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(23)"><circle r="2.6" cx="3.5" cy="3.5"/></pattern>
+ <pattern id="shade" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(35)"><rect width="2.9" height="6"/></pattern>
+ <pattern id="bright" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(-25)"><rect fill="#fff2d1" width="1.5" height="4"/></pattern>
+ <path id="gear" d="M102.4 -27.4L104.7 -16.6L131.2 -14.5L131.2 14.5L104.7 16.6L102.4 27.4L99 38L120.9 53.1L106.4 78.1L82.4 66.7L75 75L66.7 82.4L78.1 106.4L53.1 120.9L38 99L27.4 102.4L16.6 104.7L14.5 131.2L-14.5 131.2L-16.6 104.7L-27.4 102.4L-38 99L-53.1 120.9L-78.1 106.4L-66.7 82.4L-75 75L-82.4 66.7L-106.4 78.1L-120.9 53.1L-99 38L-102.4 27.4L-104.7 16.6L-131.2 14.5L-131.2 -14.5L-104.7 -16.6L-102.4 -27.4L-99 -38L-120.9 -53.1L-106.4 -78.1L-82.4 -66.7L-75 -75L-66.7 -82.4L-78.1 -106.4L-53.1 -120.9L-38 -99L-27.4 -102.4L-16.6 -104.7L-14.5 -131.2L14.5 -131.2L16.6 -104.7L27.4 -102.4L38 -99L53.1 -120.9L78.1 -106.4L66.7 -82.4L75 -75L82.4 -66.7L106.4 -78.1L120.9 -53.1L99 -38Z"/>
+ <path id="small" d="M53.2 -25.6L56.9 -15.7L81.5 -15.6L81.5 15.6L56.9 15.7L53.2 25.6L47.7 34.7L63 54L38.7 73.4L23.2 54.3L13.1 57.5L2.6 58.9L-3 82.9L-33.3 76L-28 52L-36.8 46.1L-44.4 38.8L-66.7 49.4L-80.2 21.4L-58.1 10.5L-59 0L-58.1 -10.5L-80.2 -21.4L-66.7 -49.4L-44.4 -38.8L-36.8 -46.1L-28 -52L-33.3 -76L-3 -82.9L2.6 -58.9L13.1 -57.5L23.2 -54.3L38.7 -73.4L63 -54L47.7 -34.7Z"/>
+ <g id="ball">
+  <circle r="88" fill="#1e3ccb"/>
+  <path d="M-80-37A88 88 0 1 0 32-82C109 9-18 94-80-37" fill="url(#dots)"/>
+  <path d="M-75 46A88 88 0 0 0 77-43C91 51-18 98-75 46Z"/>
+  <ellipse cx="-37" cy="-44" rx="24" ry="11" transform="rotate(-39 -37 -44)" fill="#fff3d9"/>
+ </g>
+ <path id="spark" d="M0-56Q4-5 46 0Q4 3 0 56Q-3 3-46 0Q-4-5 0-56"/>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+#driver{animation:drive 3.4s cubic-bezier(.65,.05,.15,1) .25s both}
+#driven{animation:spin 3.4s cubic-bezier(.65,.05,.15,1) .25s both}
+#marble{animation:roll 3.6s cubic-bezier(.55,0,.22,1) both}
+#glint{animation:ping 3.6s both}
+#drop{animation:fall 3.6s both}
+@keyframes drive{to{transform:rotate(210deg)}}
+@keyframes spin{to{transform:rotate(-360deg)}}
+@keyframes roll{
+0%,12%,100%{transform:translate(0,0)}
+52%{transform:translate(294px,78px) rotate(193deg);opacity:1}
+62%{transform:translate(328px,127px) rotate(232deg) scale(.2);opacity:0}
+63%{transform:translate(-108px,-70px) rotate(-100deg) scale(.1);opacity:0}
+81%{transform:translate(-70px,-19px) rotate(-45deg);opacity:1}}
+@keyframes ping{0%,100%{transform:scale(1)}43%{transform:scale(.5)}58%{transform:scale(1.22) rotate(90deg)}}
+@keyframes fall{0%,47%,100%{transform:none}64%{transform:translate(12px,33px)}84%{transform:translate(-99px,7px)}}
+}
+*{animation:none!important;transition:none!important}</style>
+<path d="M68 433L335 360 543 423 276 499Z" fill="url(#dots)"/>
+<g transform="translate(360 347)">
+ <g id="driver">
+ <use href="#gear"/><circle r="81" fill="#fff2d1"/>
+ <circle r="66"/><circle r="53" fill="#fff2d1"/><circle r="40" fill="url(#shade)"/><circle r="22"/>
+ <circle r="9" fill="#ff5825"/>
+ <path stroke="#171612" stroke-width="20" d="M0-90V-30M78 45 26 15M-78 45-26 15"/>
+ </g>
+</g>
+<g transform="translate(166 379) rotate(-19)">
+ <g id="driven">
+ <use href="#small" fill="#fff3d9"/><circle r="38"/><circle r="22" fill="url(#bright)"/><circle r="10" fill="#ff5825"/>
+ </g>
+</g>
+<path d="M504 258v131l31-9V250Z"/>
+<path fill="#fff3d9" d="M493 255v131l11 3V258Z"/>
+<path fill="url(#shade)" d="M493 255v131l11 3V258Z"/>
+<path d="M78 169l369 99 95-25-370-99Z" fill="#fff3d9"/>
+<path d="M78 169v51l369 99v-51Z"/>
+<path d="M447 319l95-25v-51l-95 25" fill="#fff3d9"/>
+<path d="M447 319l95-25v-51l-95 25" fill="url(#shade)"/>
+<path d="M93 186l341 91M93 195l341 91M93 204l341 91" fill="none" stroke="#fff2d1" stroke-width="3.5"/>
+<path d="M169 151l361 97-32 8-361-96z" fill="url(#shade)"/>
+<g transform="translate(199 103)"><g id="marble"><use href="#ball"/></g></g>
+<g transform="translate(469 97)" fill="#fff2d1"><g id="glint"><use href="#spark"/><use href="#spark" transform="translate(49 -37) scale(.45)"/></g></g>
+<g transform="translate(79 274)" fill="#171612"><use href="#spark" transform="scale(.55)"/></g>
+<path d="M285 68l80 21m-68-1 105 28m-98-7 53 14" fill="none" stroke="#171612" stroke-width="5"/>
+<g transform="translate(516 412) scale(.455)"><g id="drop"><use href="#ball"/></g></g>
+</svg>

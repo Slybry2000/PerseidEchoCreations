@@ -1,0 +1,92 @@
+<svg viewBox="0 0 600 520" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#141418">
+<title>A paper plane taking off from an airmail envelope</title>
+<defs>
+ <pattern id="mail-dots" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+  <circle cx="3" cy="3" r="1.86" fill="#141418"/>
+ </pattern>
+ <pattern id="mail-fine" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+  <circle cx="2" cy="2" r="1.04" fill="#141418"/>
+ </pattern>
+ <pattern id="mail-red" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+  <circle cx="3.5" cy="3.5" r="2.1" fill="#ff582a"/>
+ </pattern>
+ <pattern id="mail-stripes" width="72" height="14" patternUnits="userSpaceOnUse" patternTransform="skewX(-32)">
+  <path d="M0 0h21v14H0z" fill="#ff582a"/><path d="M36 0h21v14H36z" fill="#2046c8"/>
+ </pattern>
+ <g id="mail-star"><path d="M0-35C1.5-6 6-1.5 35 0 6 1.5 1.5 6 0 35-1.5 6-6 1.5-35 0-6-1.5-1.5-6 0-35"/></g>
+ <g id="mail-flash"><path d="M0-39 5-10 22-22 10-5 39 0 10 5 22 22 5 10 0 39-5 10-22 22-10 5-39 0-10-5-22-22-5-10Z"/></g>
+ <path id="mail-arc" d="M338 367C489 440 584 388 550 302 522 232 409 266 440 321 484 400 608 278 522 157"/>
+ <path id="mail-wave" d="M2 0c16-11 31 11 48 0s31 11 48 0"/>
+ <clipPath id="mail-bounds"><rect x="0" y="0" width="360" height="195" rx="5"/></clipPath>
+ <style>
+ @media (prefers-reduced-motion:no-preference){
+ .mail-launch{animation:mail-fly 3.6s cubic-bezier(.25,.65,.25,1) both;transform-origin:300px 183px}
+ .mail-pulse{animation:mail-flare 3.6s ease-out both;transform-origin:center;transform-box:fill-box}
+ .mail-streak{animation:mail-draw 3.6s ease-in-out both}
+ .mail-spark{animation:mail-orbit 3.6s ease-in-out both}
+ .mail-envelope{animation:mail-lift 3.6s ease-out both;transform-origin:180px 405px}
+ }
+ @keyframes mail-fly{0%{transform:translate(-29px,23px) rotate(-5deg)}14%{transform:translate(-52px,41px) rotate(-9deg)}35%{transform:translate(14px,-9px) rotate(1deg)}57%{transform:translate(-9px,7px) rotate(-2deg)}78%{transform:translate(4px,-2px)}100%{transform:none}}
+ @keyframes mail-flare{0%,12%{transform:scale(.82)}22%{transform:scale(1.16) rotate(18deg)}38%{transform:scale(.65) rotate(-6deg)}76%{transform:scale(1.04)}100%{transform:none}}
+ @keyframes mail-draw{0%,7%{stroke-dashoffset:1020;stroke-dasharray:1020}70%,100%{stroke-dashoffset:0;stroke-dasharray:1020}}
+ @keyframes mail-orbit{0%,6%{offset-distance:0}68%,100%{offset-distance:100%}}
+ @keyframes mail-lift{0%{transform:rotate(0)}14%{transform:rotate(-2deg)}27%{transform:rotate(2.1deg)}44%{transform:rotate(-.9deg)}66%,100%{transform:none}}
+ </style>
+</defs>
+<g stroke="#fff3d8" fill="none">
+ <use xlink:href="#mail-arc" stroke-width="1.5" stroke-dasharray="6 6"/>
+ <use xlink:href="#mail-arc" class="mail-streak" stroke-width="3.3"/>
+</g>
+<g transform="translate(64 154)" fill="#ff582a"><use xlink:href="#mail-flash" class="mail-pulse"/></g>
+<g transform="translate(96 77) scale(.44)" fill="#fff3d8"><use xlink:href="#mail-star" class="mail-pulse"/></g>
+<g transform="translate(479 436) scale(.75)" fill="#fff3d8"><use xlink:href="#mail-star" class="mail-pulse"/></g>
+<g transform="translate(526 427) scale(.33)" fill="#ff582a"><use xlink:href="#mail-star" class="mail-pulse"/></g>
+<g class="mail-envelope">
+ <g transform="translate(34 322) rotate(-12.5) scale(.93)">
+  <path d="M10 8 181-105Q190-112 201-105L370 9V190Q370 205 356 205H12Z"/>
+  <path d="M0 3 171-115Q180-121 189-115L360 3V195H0Z" fill="#fff3d8"/>
+  <path d="M0 7 172-108Q180-114 188-108L360 7V185H0Z"/>
+  <path d="M0 4 180-114 360 4Z" fill="url(#mail-red)"/>
+  <path d="M0 0H360V9H0Z" fill="url(#mail-dots)"/>
+  <path d="M0 0H360" stroke="#fff3d8" stroke-width="1.2"/>
+  <path d="M85 70 248-61 281-59 122 74Z" fill="#ff582a"/>
+  <path d="M135 74 267-41 301-38 155 82Z" fill="#fff3d8"/>
+  <path d="M65 67 149-4 182-8 102 63Z" fill="#2046c8"/>
+  <g clip-path="url(#mail-bounds)">
+   <path d="M0 0 180 106 360 0V195H0Z" fill="#fff3d8"/>
+   <path d="M0 0 180 106 0 195Z" fill="url(#mail-fine)"/>
+   <path d="M0 0 180 106 360 0" stroke="#141418" stroke-width="2" fill="none"/>
+   <path d="M0 195 171 83Q180 76 189 83L360 195Z"/>
+   <path d="M0 200 172 89Q180 84 188 89L360 200Z" fill="#fff3d8"/>
+   <path d="M0 172H360V195H0Z" fill="#fff3d8"/>
+   <path d="M24 177H345V191H24Z" fill="url(#mail-stripes)" transform="translate(-6 0)"/>
+   <path d="M0 0H12V195H0Zm348 0h12v195h-12z" fill="#fff3d8"/>
+   <g transform="translate(302 97) rotate(-5)" stroke="#141418" fill="none">
+    <circle r="32" stroke-width="3"/>
+    <circle r="24" stroke-width="1.5"/>
+    <circle r="17" stroke-width="4.5" stroke-dasharray="2 3"/>
+    <circle r="10" stroke="none" fill="#ff582a"/>
+    <g transform="translate(-73 -14) scale(.64 .78)" stroke-width="2.8">
+     <use xlink:href="#mail-wave"/><use xlink:href="#mail-wave" y="10"/><use xlink:href="#mail-wave" y="20"/><use xlink:href="#mail-wave" y="30"/>
+    </g>
+   </g>
+  </g>
+ </g>
+</g>
+<g class="mail-launch">
+ <path d="M137 152 571 24 373 284 304 238 239 312 243 205Z"/>
+ <path d="M133 137 574 21 245 194Z" fill="#fff3d8"/>
+ <path d="M245 194 574 21 304 231 239 299Z" fill="#ff582a"/>
+ <path d="M245 194 574 21 270 210 239 299Z" fill="url(#mail-dots)"/>
+ <path d="M239 299 278 201 304 225Z"/>
+ <path d="M278 201 574 21 377 271Z" fill="#fff3d8"/>
+ <path d="M278 201 574 21 360 259Z" fill="url(#mail-fine)"/>
+ <path d="M246 193 574 21 218 180Z" fill="url(#mail-fine)"/>
+ <path d="M276 203 574 21" fill="none" stroke="#141418" stroke-width="1.7"/>
+ <path d="M239 299 245 194" stroke="#141418" stroke-width="1.5"/>
+</g>
+<g fill="#ff582a" transform="translate(522 157)">
+ <g class="mail-pulse"><use xlink:href="#mail-flash" transform="scale(.9)"/></g>
+</g>
+<circle r="7" fill="#ff582a" class="mail-spark" style="offset-path:path('M338 367C489 440 584 388 550 302 522 232 409 266 440 321 484 400 608 278 522 157');offset-distance:100%"/>
+</svg>
