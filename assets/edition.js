@@ -85,7 +85,12 @@
     if(mode!=='read'||i===-1)closeReader();
     const bookRoute=['index','shelf','read','services','main','top',''].includes(mode);
     if(!ready || bookRoute){
-      if(bookRoute && mode!=='main' && window.scrollY)window.scrollTo({top:0,behavior:'instant'});
+      if(bookRoute && mode!=='main'){
+        const box=rack.getBoundingClientRect();
+        if(mode===''||mode==='top'){ if(window.scrollY)window.scrollTo({top:0,behavior:'instant'}) }
+        else if(box.top<0||box.top>innerHeight*.72||(mode==='index'&&innerWidth<=720))
+          window.scrollTo({top:Math.max(0,window.scrollY+box.top-(innerWidth<=720?24:96)),behavior:'instant'});
+      }
       switchMode(mode==='index');
       setBook(i>=0?i:mode==='index'?selected:3);
       if(mode==='read' && i>=0)openChapter(i);
